@@ -1,0 +1,546 @@
+    body {
+      margin: 0;
+      overflow-x: hidden;
+      font-family: 'Courier New', monospace;
+    }
+    .top-banner {
+      background-color: #121018;
+      color: white;
+      text-align: center;
+      padding: 8px 0;
+      font-size: 16px;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      border-bottom: 1px solid #ccc;
+    }
+    .navbar .logo {
+      font-weight: bold;
+      font-size: 32px;
+    }
+    .navbar .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+    }
+    .nav-icons i {
+      font-size: 30px;
+      cursor: pointer;
+    }
+    .nav-icons .cart {
+      position: relative;
+    }
+
+    .user-contact{
+      font-size: 15px;
+    }
+
+    .cart span {
+      position: absolute;
+      top: -8px;
+      right: -10px;
+      font-size: 12px;
+      background: black;
+      color: white;
+      border-radius: 50%;
+      padding: 2px 5px;
+    }
+    .search-btn {
+      border: 1px solid black;
+      padding: 12px 30px;
+      border-radius: 30px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      transition: all 0.5s ease;
+      gap: 8px;
+
+    }
+    .search-btn:hover {
+      background-color: royalblue;
+      color: white;
+    }
+
+
+    
+    /* Navbar Menu */
+    .menu {
+      display: flex;
+      background-color: #1a1a2e;
+      padding: 15px 20px;
+    }
+
+    .menu a,
+    .dropdown-parent > a {
+      padding: 0px 25px;
+      font-size: 16px;
+      color: white;
+      letter-spacing: -1px;
+      text-decoration: none;
+      position: relative;
+    }
+
+    .menu a:hover,
+    .dropdown-parent > a:hover {
+      background-color: #29293d;
+    }
+
+    .dropdown-parent {
+      position: relative;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 124%;
+      left: 0;
+      background-color: #333;
+      min-width: 180px;
+      z-index: 100;
+      border-radius: 4px;
+    }
+
+    .dropdown-menu a {
+      padding: 10px 15px;
+      display: block;
+      color: white;
+    }
+
+    .dropdown-menu a:hover {
+      background-color: #444;
+    }
+
+    .dropdown-parent:hover .dropdown-menu {
+      display: block;
+    }
+
+    /* Optional: Call link style */
+    .menu a.call-link {
+      color: #00bfff;
+    }
+
+    
+
+    .login{
+      cursor: pointer;
+    }
+    
+    .login:hover{
+      color: #ccc;
+    }
+
+    .image-gadget{
+      width: 100%;
+      height: 38rem;
+    }
+
+    .offer-strip {
+      width: 100%;
+      background-color: rgb(41, 91, 41);
+      overflow: hidden;
+      padding: 20px 0;
+      border-radius: none;
+      margin: -5px 0;
+      position: relative; 
+    } 
+
+    .scrolling-text {
+      display: flex;
+      animation: scroll-right 10s linear infinite; 
+   }
+
+    .scrolling-text span {
+      white-space: nowrap;
+      font-size: 22px;
+      font-weight: bold;
+      color: white;
+      padding-right: 100%;  
+   } 
+
+/* Animation: left se right, fir reset */
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+    
+   /* Responsive font size for small screens */
+     @media (max-width: 600px) {
+    .offer-strip {
+      font-size: 14px;
+    }
+}
+    
+    .position-for-text-btn{
+        position: relative;
+        bottom: 37rem;
+        left: 3rem;
+        pointer-events: auto;
+        width: 45.15625%;
+        height: auto;
+    }
+
+    .shop-the-top-h1{
+       font-size: 50px;
+       margin-bottom: 20px;
+       color: white;
+    }
+
+    .get-more-para{
+       font-size: 26px;
+       margin-top: 14px;
+       color: white;
+       overflow-wrap: break-word;
+    }
+
+    .Shopnow-btn{
+       padding: 14px 38px;
+       border-radius: 25px;
+       border: none;
+       color: white;
+       font-weight: 700;
+       font-size: 15px;
+       transition: all 0.5s ease;
+       background-color: royalblue;
+    }
+
+    .Shopnow-btn:hover{
+      color: royalblue;
+      background-color: white;
+      transform: scale(1.1);  /* thoda bada ho jayega */
+    }
+
+
+
+
+    @media (max-width: 768px) {
+  /* Navbar: logo + icons stack vertically */
+  body{
+    overflow: hidden;
+  }
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+  }
+
+  .navbar .logo {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .navbar .nav-right {
+    width: 100%;
+    justify-content: space-between;
+    gap: 30px;
+  }
+
+  .toggle-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .toggle-btn {
+    font-size: 28px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+
+  /* Menu hidden by default */
+  .menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px 0;
+    gap: 20px;
+  }
+
+  .menu.show {
+    display: flex;
+  }
+
+  .menu a {
+    font-size: 18px;
+    text-align: left;
+  }
+
+  /* Adjust image and text position */
+  .image-gadget {
+    height: 20rem;
+    object-fit: cover;
+  }
+
+  .position-for-text-btn {
+    position: relative;
+    width: 100%;
+    padding: 20px;
+    bottom: 327px;
+    left: -28px;
+    text-align: center;
+  }
+
+  .shop-the-top-h1 {
+    font-size: 32px;
+  }
+
+  .get-more-para {
+    font-size: 18px;
+  }
+
+  .Shopnow-btn {
+    font-size: 14px;
+    padding: 12px 28px;
+  }
+}
+.New-product-section-padding-4TH{
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  padding-left: 2rem;
+  padding-right: 2rem;
+  margin-top: -19rem;
+  background-color: rgb(41, 91, 41);
+}
+
+.display-flex-for-new-and-viewbtn{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.New-Products-h2{
+  font-size: 36px;
+  font-weight: 900;
+  color: wheat;
+}
+
+
+
+
+.layered-hover-btn {
+  background: #a8eb9c;            /* button fill color */
+  color: #000;                    /* text color */
+  padding: 14px 34px;
+  font-size: 16px;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;            /* rounded button */
+  cursor: pointer;
+  transition: box-shadow 0.4s ease;
+  position: relative;
+  z-index: 1;
+}
+
+/* Hover effect: layered glow on border */  
+  .layered-hover-btn:hover {
+    box-shadow:
+    0 0 0 4px rgba(100, 255, 100, 0.4),   /* inner ring */
+    0 0 0 8px rgba(100, 255, 100, 0.25),  /* middle ring */
+    0 0 0 12px rgba(100, 255, 100, 0.15); /* outer ring */
+  }
+                          
+/* Papularity sort list css */
+  .dropdown {
+    position: relative;
+    display: inline-block;
+  } 
+
+
+  .dropbtn {
+    background-color: white;
+    color: black;
+    padding: 10px 16px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    transition: all 0.2s ease;
+  }
+
+  .dropbtn:hover {
+    background-color: #f5f5f5;
+  }
+
+  .dropbtn strong {
+    font-weight: bold;
+  }
+
+  .dropbtn svg {
+    width: 12px;
+    height: 12px;
+    fill: #0a4a63;
+    transition: transform 0.3s ease;
+  }
+
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    z-index: 1;
+    margin-top: 8px;
+    overflow: hidden;
+  }
+
+  .dropdown-content a {
+    color: black;
+    padding: 10px 14px;
+    text-decoration: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s ease;
+  }
+
+  .dropdown-content a:hover {
+    background-color: #f0f8ff;
+  }
+
+  .dropdown-content a .tick {
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.2s ease;
+    color: #0a4a63;
+    font-size: 14px;
+  }
+
+  /* Show tick for selected option */
+  .dropdown-content a.selected .tick {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  /* Show menu when active */
+  .dropdown.active .dropdown-content {
+    display: block;
+    animation: fadeIn 0.2s ease-in-out;
+  }
+
+  /* Rotate arrow when active */
+  .dropdown.active .dropbtn svg {
+    transform: rotate(180deg);
+  }
+
+  /* Smooth fade animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  /* End papularity list */
+
+     
+    .card-padding-no1{
+      padding-top: 2rem;
+      padding-bottom: 2rem;
+      padding-left: 2rem;
+      padding-right: 2rem;
+      background-color: rgb(41, 91, 41); /* Fixed color */
+    } 
+
+    .card-grid-no04{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr); /* 4 columns */ 
+      gap: 46px;
+    }
+   
+    .card-border{
+      border: 2px solid black;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+      display: inline-block;
+      vertical-align: top;
+      box-shadow: 0 0 1px rgba(0,0,0,0.5); 
+      cursor: pointer;
+      border: none;
+    } 
+
+    .Elc-image-container{
+      object-fit: cover; 
+        
+    }
+
+    .Elc-image-444{
+      width: 100%;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+      border-radius: 15px;
+      transition: all 0.3s ease;
+    }
+
+    .Elc-image-444:hover{
+      transform: scale(1.1); /* Zoom effect */
+    }
+
+    .detial-container-flex-direction{
+      display: flex;
+      flex-direction: column;
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+
+    .product-name{
+      overflow: hidden;
+      font-weight: 800;
+      font-size: 20px;
+      height: 40px;
+      margin-bottom: 1px;
+      color: wheat;
+    }
+
+    .price-money{
+      font-size: 14px;
+    }
+       
+    .rating {
+      margin-top: 8px;
+      color: gold;
+      font-size: 25px;
+      margin: 0;
+    }
+
+    .wishlist-btn-container-01{
+      position: absolute;
+      background: transparent;
+      box-shadow: none;
+      border: none;
+      top: 67.5rem;
+      right: 61rem;
+      z-index: 2;
+      padding: 1rem;
+      cursor: pointer;
+    }
+
+    .Wishlist-btn{
+      font-weight: 500;
+      font-size: 22px; 
+    }
+
+    .Wishlist-btn:hover{
+      color: red;
+    }
+
+
+    
+    
+
+    
+    
